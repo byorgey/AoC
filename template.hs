@@ -1,5 +1,5 @@
 #!/usr/bin/env stack
--- stack --resolver lts-24.21 script --package containers --package split --package array
+-- stack --resolver lts-24.69 script --package containers --package split --package array
 
 {-# LANGUAGE FlexibleContexts #-}
 {-# LANGUAGE ImportQualifiedPost #-}
